@@ -1,0 +1,185 @@
+# ========================================
+# Python 后端相关
+# ========================================
+
+# 虚拟环境
+venv/
+env/
+ENV/
+.venv/
+
+# Python 编译文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 分发/打包
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# 单元测试/覆盖率
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# ========================================
+# Node.js 前端相关
+# ========================================
+
+# 依赖
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 构建输出
+dist/
+dist-ssr/
+*.local
+
+# 编辑器缓存
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ========================================
+# 数据库和数据文件
+# ========================================
+
+# SQLite 数据库
+*.db
+*.sqlite
+*.sqlite3
+
+# 数据文件夹（如果有缓存的股票数据）
+data/
+*.csv
+*.xlsx
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+
+# ========================================
+# 环境变量和配置
+# ========================================
+
+# 环境变量文件（敏感信息）
+.env
+.env.local
+.env.*.local
+
+# 保留示例文件
+!.env.example
+
+# ========================================
+# 系统文件
+# ========================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ========================================
+# IDE 和编辑器
+# ========================================
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+
+# ========================================
+# 日志文件
+# ========================================
+
+logs/
+*.log
+
+# ========================================
+# 临时文件
+# ========================================
+
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~.nib
+
+# ========================================
+# 缓存和本地存储
+# ========================================
+
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+
+# ========================================
+# 测试
+# ========================================
+
+coverage/
+.nyc_output/
+
+# ========================================
+# 其他
+# ========================================
+
+# 备份文件
+*.backup
+*.old

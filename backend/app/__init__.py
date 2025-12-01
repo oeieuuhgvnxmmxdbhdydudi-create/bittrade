@@ -1,0 +1,1 @@
+# BitTrade Backend Application
