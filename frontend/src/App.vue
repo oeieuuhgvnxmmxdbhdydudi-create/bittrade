@@ -27,6 +27,16 @@
               <span>回测结果</span>
             </el-menu-item>
           </el-menu>
+          
+          <!-- 主题切换按钮 -->
+          <el-button
+            :icon="themeStore.isDark ? 'Sunny' : 'Moon'"
+            circle
+            @click="themeStore.toggleTheme"
+            class="theme-toggle"
+          >
+            <el-icon><component :is="themeStore.isDark ? 'Sunny' : 'Moon'" /></el-icon>
+          </el-button>
         </div>
       </el-header>
 
@@ -41,10 +51,12 @@
 <script setup>
 import { ref, watch } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
+import { useThemeStore } from './stores'
 
 const router = useRouter()
 const route = useRoute()
 const activeMenu = ref(route.path)
+const themeStore = useThemeStore()
 
 watch(() => route.path, (newPath) => {
   activeMenu.value = newPath
@@ -152,5 +164,20 @@ const handleMenuSelect = (index) => {
   max-width: 1600px;
   margin: 0 auto;
   width: 100%;
+}
+
+/* 主题切换按钮 */
+.theme-toggle {
+  margin-left: auto;
+  background: rgba(99, 102, 241, 0.1) !important;
+  border: none !important;
+  color: var(--primary-color) !important;
+  transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background: var(--primary-color) !important;
+  color: white !important;
+  transform: rotate(180deg);
 }
 </style>
