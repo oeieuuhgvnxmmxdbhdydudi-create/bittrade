@@ -255,6 +255,8 @@ start_frontend.bat
 ```
 
 3. **测试新功能**
+- 访问前端: http://localhost:3088
+- 访问后端: http://localhost:9088
 - 点击右上角月亮图标切换暗黑模式
 - 访问 `/docs` 查看新增的API接口
 - 尝试创建机器学习策略

@@ -24,6 +24,11 @@ const routes = [
         path: '/backtest',
         name: 'BacktestResult',
         component: () => import('@/views/BacktestResult.vue')
+    },
+    {
+        path: '/compare',
+        name: 'StrategyCompare',
+        component: () => import('@/views/StrategyCompare.vue')
     }
 ]
 

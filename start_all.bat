@@ -19,7 +19,7 @@ start "BitTrade Frontend" cmd /k "call start_frontend.bat"
 
 echo.
 echo 系统已启动！
-echo 前端地址: http://localhost:5173
-echo 后端地址: http://localhost:8000
+echo 前端地址: http://localhost:3088
+echo 后端地址: http://localhost:9088
 echo.
 pause

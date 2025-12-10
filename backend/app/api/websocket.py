@@ -9,7 +9,7 @@ import json
 from datetime import datetime
 
 from ..utils.logger import logger
-from ..datasources import AKShareDataSource
+from ..datasources import AKShareAPI
 
 router = APIRouter()
 
@@ -85,7 +85,7 @@ async def push_realtime_data(stock_code: str):
     推送实时数据
     模拟实时数据推送（生产环境应连接真实数据源）
     """
-    datasource = AKShareDataSource()
+    datasource = AKShareAPI()
     
     while True:
         try:

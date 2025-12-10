@@ -26,6 +26,10 @@
               <el-icon><TrendCharts /></el-icon>
               <span>回测结果</span>
             </el-menu-item>
+            <el-menu-item index="/compare">
+              <el-icon><DataLine /></el-icon>
+              <span>策略对比</span>
+            </el-menu-item>
           </el-menu>
           
           <!-- 主题切换按钮 -->

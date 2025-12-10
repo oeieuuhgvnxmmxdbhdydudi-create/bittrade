@@ -40,9 +40,9 @@ docker-compose up -d --build
 
 ### 访问应用
 
-- **前端**: http://localhost
-- **后端API**: http://localhost:8000
-- **API文档**: http://localhost:8000/docs
+- **前端**: http://localhost:3088
+- **后端API**: http://localhost:9088
+- **API文档**: http://localhost:9088/docs
 
 ---
 

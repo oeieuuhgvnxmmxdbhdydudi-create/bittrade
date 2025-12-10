@@ -13,7 +13,7 @@ if not exist node_modules (
 
 echo.
 echo 启动前端服务...
-echo 访问地址: http://localhost:5173
+echo 访问地址: http://localhost:3088
 echo.
 
 call npm run dev
